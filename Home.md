@@ -91,3 +91,9 @@ bun run build
 ```
 
 构建成功后提交并推送修改，再通过 Pull Request 合并到 `main`；合并后网站会按仓库的部署工作流更新。不要把密码、私钥或其他凭据写进内容文件或提交到仓库。
+
+## 维护本 Wiki
+
+本页的仓库源文件是 `docs/wiki/Home.md`。在仓库中编辑并合并到 `main` 后，GitHub Actions 会自动同步 `docs/wiki/` 下的页面到 Wiki。该目录是 Wiki 的唯一来源：新增页面会同步创建，删除源文件也会删除对应 Wiki 页面。
+
+首次启用或同步失败时，按仓库 `README.md` 的“自动同步 Wiki”说明配置 `WIKI_TOKEN`。也可以在 GitHub 仓库的 Actions 页面手动运行 **Sync Wiki** 工作流。
